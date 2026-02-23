@@ -66,6 +66,7 @@ webapp/
 ```
 
 ## 🔗 Keçidlər
+- **Live Demo**: https://3000-iggj4zt0190c1gwvu6i6l-cc2fbc16.sandbox.novita.ai
 - **GitHub**: https://github.com/gupi9163-lab/semestr
 - **WhatsApp Dəstək**: +994559406018
 
